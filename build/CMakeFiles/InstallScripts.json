@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/lauraz/c++ large/CS106L-Self-Learning/assignments/GapBuffer/build/cmake_install.cmake",
+		"/Users/lauraz/c++ large/CS106L-Self-Learning/assignments/GapBuffer/build/_deps/googletest-build/cmake_install.cmake",
+		"/Users/lauraz/c++ large/CS106L-Self-Learning/assignments/GapBuffer/build/_deps/googletest-build/googlemock/cmake_install.cmake",
+		"/Users/lauraz/c++ large/CS106L-Self-Learning/assignments/GapBuffer/build/_deps/googletest-build/googletest/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
